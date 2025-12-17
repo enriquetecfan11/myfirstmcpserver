@@ -13,7 +13,7 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "Servidor local implementando Model Context Protocol",
+  "description": "Plantilla de servidor MCP en Node basada en Express + SSE",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.7.0",
     "express": "^5.1.0"
